@@ -1,0 +1,7 @@
+In terms of Confidentiality:
+    -My program demonstrates that only correct credentials can access the Admin the function
+    -Prevents only other users that are not general from accessing the functions
+In terms of Integrity:
+    -Verification cross-reference with the hardcoded data-base(dictionary)
+In terms of Availability:
+    -The program runs cleanly and functions are called properly
